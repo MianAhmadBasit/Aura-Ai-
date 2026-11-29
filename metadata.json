@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Growth Platform",
+  "description": "An AI-powered social media management, growth, scheduling, analytics, and content generation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
